@@ -1,0 +1,49 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+.env
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# cursor
+.cursor/
+
+# batch files (keep START_SERVER.bat for convenience)
+push-to-github.bat
+# START_SERVER.bat
+
+# test files
+test-connection.js
+test-server.js
+start-server.js
+verify-setup.js
+server-output.txt
+
